@@ -1,0 +1,12 @@
+numpy
+pandas
+matplotlib
+nltk
+wordcloud
+gensim
+scikit-learn
+tensorflow
+torch
+datasets
+transformers
+accelerate
