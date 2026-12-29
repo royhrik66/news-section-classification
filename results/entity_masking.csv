@@ -1,0 +1,3 @@
+input type,average words,test accuracy,test macro F1
+headline + description,24.898899,0.968646,0.968727
+"headline + description, names masked",25.711426,0.932622,0.93279

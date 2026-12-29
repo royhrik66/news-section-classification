@@ -1,0 +1,31 @@
+model,setting,validation accuracy,validation macro F1
+Logistic Regression,C = 0.5,0.951301,0.951386
+Logistic Regression,C = 1.0,0.954636,0.954703
+Logistic Regression,C = 5.0,0.956638,0.956712
+Multinomial Naive Bayes,alpha = 0.1,0.961975,0.962056
+Multinomial Naive Bayes,alpha = 0.5,0.961975,0.962056
+Multinomial Naive Bayes,alpha = 1.0,0.96064,0.960717
+Random Forest,n_estimators = 100,0.91928,0.919558
+Random Forest,n_estimators = 200,0.917945,0.918253
+Random Forest,n_estimators = 300,0.916611,0.916941
+SimpleRNN,units = 32,0.924616,0.924664
+SimpleRNN,units = 64,0.941961,0.942049
+SimpleRNN,units = 128,0.890594,0.890678
+GRU,units = 32,0.951301,0.951406
+GRU,units = 64,0.941294,0.941584
+GRU,units = 128,0.936624,0.936946
+LSTM,units = 32,0.941961,0.942251
+LSTM,units = 64,0.9493,0.949446
+LSTM,units = 128,0.952635,0.952794
+Bidirectional SimpleRNN,units = 32,0.935957,0.935721
+Bidirectional SimpleRNN,units = 64,0.928619,0.928556
+Bidirectional SimpleRNN,units = 128,0.922615,0.922352
+Bidirectional GRU,units = 32,0.956638,0.956697
+Bidirectional GRU,units = 64,0.949967,0.950112
+Bidirectional GRU,units = 128,0.9493,0.949525
+Bidirectional LSTM,units = 32,0.951968,0.952069
+Bidirectional LSTM,units = 64,0.941961,0.942099
+Bidirectional LSTM,units = 128,0.953969,0.95403
+BERT Base,"lr = 2e-05, epochs = 2, batch = 16",0.977318,0.977331
+BERT Base,"lr = 3e-05, epochs = 3, batch = 16",0.981321,0.981319
+BERT Base,"lr = 5e-05, epochs = 2, batch = 32",0.981321,0.981311

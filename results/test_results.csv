@@ -1,0 +1,11 @@
+model,best setting,test accuracy,test macro F1
+BERT Base,"lr = 3e-05, epochs = 3, batch = 16",0.97932,0.979357
+Logistic Regression,C = 5.0,0.968646,0.968727
+Multinomial Naive Bayes,alpha = 0.1,0.959306,0.959339
+Bidirectional GRU,units = 32,0.953302,0.953446
+LSTM,units = 128,0.950634,0.950803
+GRU,units = 32,0.947298,0.947424
+Bidirectional LSTM,units = 128,0.945297,0.945308
+Bidirectional SimpleRNN,units = 32,0.942628,0.942313
+SimpleRNN,units = 64,0.933289,0.933547
+Random Forest,n_estimators = 100,0.918612,0.918958

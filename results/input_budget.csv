@@ -1,0 +1,4 @@
+input type,average words,test accuracy,test macro F1
+headline only,9.671815,0.933289,0.933529
+headline + description,24.898899,0.968646,0.968727
+full article,125.890176,0.981321,0.981357
